@@ -271,6 +271,16 @@ function openPropertyGallery(){
     if(event.key==='ArrowRight')dialog.querySelector('.lightbox-next').click();
     if(event.key==='ArrowLeft')dialog.querySelector('.lightbox-prev').click();
   });
+  let touchStartX=null;
+  dialog.querySelector('img').addEventListener('touchstart',event=>{
+    touchStartX=event.changedTouches[0].clientX;
+  },{passive:true});
+  dialog.querySelector('img').addEventListener('touchend',event=>{
+    if(touchStartX===null)return;
+    const distance=event.changedTouches[0].clientX-touchStartX;
+    touchStartX=null;
+    if(Math.abs(distance)>50)dialog.querySelector(distance<0?'.lightbox-next':'.lightbox-prev').click();
+  },{passive:true});
   dialog.addEventListener('close',()=>dialog.remove(),{once:true});
   document.body.append(dialog);
   update();
