@@ -196,6 +196,45 @@ const oldRender4=render;
 render=function(){oldRender4();const p=document.querySelector('#screen .page');if(!p)return;const web=format==='web';if(view==='home'){const dest=web?p.querySelector('.webcontent'):p;if(dest){dest.insertAdjacentHTML('afterbegin',advantages());dest.insertAdjacentHTML('beforeend',businessLinks())}}if(view==='catalog'){const list=p.querySelector('#results');if(list){const limits=key==='n'?[30000000,50000000,70000000,100000000]:key==='v'?[800,1200,1800,3000]:[5000,10000,30000,50000];list.insertAdjacentHTML('beforebegin',`<div class="catalogtools"><label>Сортировка<select id="sortcatalog"><option value="default">По умолчанию</option><option value="asc">Сначала дешевле</option><option value="desc">Сначала дороже</option></select></label><label>Цена до<select id="budgetcatalog"><option value="all">Любая</option>${limits.map(x=>`<option value="${x}">${money(x)}</option>`).join('')}</select></label></div><div class="catalogcount">${items().length} позиций в каталоге</div>`);document.getElementById('sortcatalog').value=s().sort||'default';document.getElementById('budgetcatalog').value=s().budget||'all'}}if(view==='detail'){const i=selected(),holder=web?p.querySelector('.detailgrid>div:last-child'):p;holder?.insertAdjacentHTML('beforeend',`<div class="detail-extra"><h3>${key==='v'?'О блюде':key==='n'?'Характеристики объекта':'О процедуре'}</h3><div class="panel">${key==='v'?sum('Категория',i[5])+sum('Подача','По меню ресторана'):key==='n'?sum('Площадь и комнаты',i[2])+sum('Тип объекта',i[5])+sum('Формат просмотра','Лично или онлайн'):sum('Направление',i[5])+sum('Первый этап','Консультация специалиста')}</div><p>${key==='v'?'Пожелания и особенности питания можно указать при оформлении.':key==='n'?'Стоимость и условия сделки уточняются при персональной консультации.':'Показания, противопоказания и сроки определяются после диагностики.'}</p>${key==='n'?btn('Рассчитать ипотеку','go:mortgage','secondary'):btn('Задать вопрос','go:contact','secondary')}</div>`);if(extraItems[key].some(x=>x[0]===i[0]))holder?.insertAdjacentHTML('beforeend','<p class="note">Изображение иллюстрирует категорию.</p>')}
 if(view==='profile')p.insertAdjacentHTML('beforeend',row('Мои обращения','История обратной связи','go:contacthistory','bell'));
 if(web){const nav=document.getElementById('nav');nav.insertAdjacentHTML('beforeend',`<button class="business-link" data-act="go:business">${biz().sections[0][0]}</button><button class="business-link contact-nav" data-act="go:contact">Связаться</button>`);let f=document.getElementById('webfooter');if(f){f.className='biz-footer';f.innerHTML=footerMarkup();f.hidden=false}}else{let f=document.getElementById('webfooter');if(f)f.hidden=true;if(view==='home'||view==='business')p.insertAdjacentHTML('beforeend',`<div class="biz-section">${footerMarkup().replace(/^/,'<div class="biz-footer">')}</div></div>`)}let w=document.getElementById('bizwidget');if(!w){w=document.createElement('button');w.id='bizwidget';w.className='biz-widget';w.dataset.act='go:contact';w.setAttribute('aria-label','Связаться с нами');w.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4h16v12H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg>';document.getElementById('phone').append(w)}w.hidden=['contact','contactdone','checkout','review','confirmation'].includes(view);if(view==='mortgage')mortgageCalc()};
+// Details belong to the same catalog entities in both display formats.
+const menuDetails={
+  scallop:['Морские гребешки, цветная капуста, сезонные овощи, зелень','Моллюски, молочные продукты'],
+  tartar:['Тунец, авокадо, цитрус, зелень','Рыба'],
+  pasta:['Паста, трюфель, пармезан, сливки','Глютен, молочные продукты, яйца'],
+  steak:['Говядина, овощи, ягодный соус','Состав соуса необходимо уточнить'],
+  dessert:['Шоколадный мусс, сезонные ягоды','Молочные продукты, возможны яйца'],
+  salad:['Листья салата, авокадо, цитрус','Состав заправки необходимо уточнить'],
+  soup:['Сезонные овощи, сливки, зелень','Молочные продукты'],
+  risotto:['Рис арборио, грибы, пармезан','Молочные продукты'],
+  berry:['Сезонные ягоды, крем','Молочные продукты']
+};
+const serviceDetails={
+  therapy:['Осмотр и обсуждение состояния зубов','Врач определяет необходимые диагностические и лечебные действия после осмотра.'],
+  implant:['Консультация по восстановлению зубного ряда','После осмотра врач обсуждает варианты восстановления, необходимые обследования и ограничения.'],
+  ortho:['Консультация по коррекции прикуса','Специалист оценивает прикус и обсуждает возможные варианты ортодонтического лечения.'],
+  esthetic:['Консультация по эстетике улыбки','Врач обсуждает состояние зубов и возможные способы восстановления внешнего вида.'],
+  hygiene:['Профессиональная гигиена','Специалист оценивает состояние полости рта и подбирает подходящий способ очищения.'],
+  diagnostics:['Первичный осмотр и обсуждение плана','Необходимость дополнительных исследований определяет врач после осмотра.'],
+  crown:['Консультация по коронкам и реставрациям','Врач оценивает состояние зуба и обсуждает подходящие варианты восстановления.'],
+  aligner:['Консультация по прозрачным капам','Ортодонт оценивает прикус и определяет, подходит ли такой вариант коррекции.']
+};
+const renderWithDetails=render;
+render=function(){
+  renderWithDetails();
+  if(view!=='detail')return;
+  const selectedItem=selected();
+  const title=document.querySelector('#screen .detailtitle');
+  if(!title)return;
+  let content='';
+  if(key==='v' && menuDetails[selectedItem[0]]){
+    const [ingredients,allergens]=menuDetails[selectedItem[0]];
+    content=`<section class="panel"><h3>Состав</h3><p>${esc(ingredients)}</p><h3>Аллергены</h3><p>${esc(allergens)}</p><p class="note">Состав и возможные следы аллергенов необходимо уточнять у ресторана.</p></section>`;
+  }else if(key==='w' && serviceDetails[selectedItem[0]]){
+    const [includes,description]=serviceDetails[selectedItem[0]];
+    content=`<section class="panel"><h3>Что включает обращение</h3><p>${esc(includes)}</p><h3>Как проходит консультация</h3><p>${esc(description)}</p><p class="note">Информация носит ознакомительный характер. Показания и лечение определяет врач.</p></section>`;
+  }
+  if(content)title.insertAdjacentHTML('afterend',content);
+};
 // Navigate only inside the selected website: pin its header, never jump to the portfolio header.
 function anchorProject(wasInside,oldY){if(format!=='web')return;const el=document.getElementById('phone');const top=el.getBoundingClientRect().top+window.scrollY;const target=wasInside?Math.max(0,top):Math.min(oldY,Math.max(0,top));window.scrollTo({top:target,behavior:'instant'})}
 go=function(v){const el=document.getElementById('phone'),y=window.scrollY,inside=el.getBoundingClientRect().top<=12;last=view;view=v;closemodal();render();document.getElementById('screen').scrollTop=0;anchorProject(inside,y)};
