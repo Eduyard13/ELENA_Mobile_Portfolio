@@ -254,6 +254,11 @@ render=function(){
   }else if(key==='w' && serviceDetails[selectedItem[0]]){
     const [includes,description]=serviceDetails[selectedItem[0]];
     content=`<section class="panel"><h3>Что включает обращение</h3><p>${esc(includes)}</p><h3>Как проходит консультация</h3><p>${esc(description)}</p><p class="note">Информация носит ознакомительный характер. Показания и лечение определяет врач.</p></section>`;
+  }else if(key==='n'){
+    const area=Number.parseFloat(selectedItem[2]);
+    if(Number.isFinite(area)&&area>0){
+      content=`<section class="panel">${sum('Стоимость за м²',money(Math.round(selectedItem[3]/area)))}<p class="note">Объект и изображения представлены как архитектурные визуализации авторского проекта.</p></section>`;
+    }
   }
   if(content)title.insertAdjacentHTML('afterend',content);
 };
