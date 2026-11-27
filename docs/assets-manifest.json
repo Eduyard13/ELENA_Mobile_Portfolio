@@ -846,6 +846,222 @@
       "bytes": 270012,
       "sha256": "60314f6ec0f43918748e66a9bceb783d3c3c911adbdf2f3f03c7d935f70e08ea",
       "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "apt-kitchen",
+      "source": "генерация OpenAI по изображению объекта",
+      "original": "/workspace/ELENIUM-originals/nord-house/apt-kitchen.png",
+      "native_size": [
+        1821,
+        864
+      ],
+      "web_path": "assets/images/nord-house/apt-kitchen.webp",
+      "web_size": [
+        1821,
+        864
+      ],
+      "bytes": 246862,
+      "sha256": "d93029bae752fa3c01d89fa064a6761b3fa3416db3cb4e3960159db36be75817",
+      "review": "Предварительный просмотр контактного листа; пространственная согласованность и проверка при 100% не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "apt-bedroom",
+      "source": "генерация OpenAI по изображению объекта",
+      "original": "/workspace/ELENIUM-originals/nord-house/apt-bedroom.png",
+      "native_size": [
+        1821,
+        864
+      ],
+      "web_path": "assets/images/nord-house/apt-bedroom.webp",
+      "web_size": [
+        1821,
+        864
+      ],
+      "bytes": 266336,
+      "sha256": "3b97b3c67d99d01cefc438f4eb15028d38922c1ecdfe5686b45c8ffe9f5985b7",
+      "review": "Предварительный просмотр контактного листа; пространственная согласованность и проверка при 100% не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "house-kitchen",
+      "source": "генерация OpenAI по изображению объекта",
+      "original": "/workspace/ELENIUM-originals/nord-house/house-kitchen.png",
+      "native_size": [
+        1763,
+        892
+      ],
+      "web_path": "assets/images/nord-house/house-kitchen.webp",
+      "web_size": [
+        1763,
+        892
+      ],
+      "bytes": 335508,
+      "sha256": "acc3a980bbcbdd15b977e228e3c0d501bbb1bc12144c4fd50a1fcd14cc3bd2c7",
+      "review": "Предварительный просмотр контактного листа; пространственная согласованность и проверка при 100% не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "house-bedroom",
+      "source": "генерация OpenAI по изображению объекта",
+      "original": "/workspace/ELENIUM-originals/nord-house/house-bedroom.png",
+      "native_size": [
+        1763,
+        892
+      ],
+      "web_path": "assets/images/nord-house/house-bedroom.webp",
+      "web_size": [
+        1763,
+        892
+      ],
+      "bytes": 350876,
+      "sha256": "6f13d5b6533397ef27c46487916a667b63b0e4465ce04cf6230714a2597bb9d2",
+      "review": "Предварительный просмотр контактного листа; пространственная согласованность и проверка при 100% не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "pent-kitchen",
+      "source": "генерация OpenAI по изображению объекта",
+      "original": "/workspace/ELENIUM-originals/nord-house/pent-kitchen.png",
+      "native_size": [
+        1796,
+        876
+      ],
+      "web_path": "assets/images/nord-house/pent-kitchen.webp",
+      "web_size": [
+        1796,
+        876
+      ],
+      "bytes": 269396,
+      "sha256": "70318fdd66b37a1c6f714506e0fddfde789a6d02f8422d27ff44d726bdbddb09",
+      "review": "Предварительный просмотр контактного листа; пространственная согласованность и проверка при 100% не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "pent-bedroom",
+      "source": "генерация OpenAI по изображению объекта",
+      "original": "/workspace/ELENIUM-originals/nord-house/pent-bedroom.png",
+      "native_size": [
+        1795,
+        876
+      ],
+      "web_path": "assets/images/nord-house/pent-bedroom.webp",
+      "web_size": [
+        1795,
+        876
+      ],
+      "bytes": 257342,
+      "sha256": "366e6f543b58170050f83bd5bc4ea7fb27e46e7ce55903485e613b7c7413cf07",
+      "review": "Предварительный просмотр контактного листа; пространственная согласованность и проверка при 100% не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "loft-kitchen",
+      "source": "генерация OpenAI по изображению объекта",
+      "original": "/workspace/ELENIUM-originals/nord-house/loft-kitchen.png",
+      "native_size": [
+        1672,
+        941
+      ],
+      "web_path": "assets/images/nord-house/loft-kitchen.webp",
+      "web_size": [
+        1672,
+        941
+      ],
+      "bytes": 307644,
+      "sha256": "6e5a6d8f6da021b4b3f32a581ef93eb90793f61a08113e34c46eaeccfd0741ea",
+      "review": "Предварительный просмотр контактного листа; пространственная согласованность и проверка при 100% не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "loft-bedroom",
+      "source": "генерация OpenAI по изображению объекта",
+      "original": "/workspace/ELENIUM-originals/nord-house/loft-bedroom.png",
+      "native_size": [
+        1672,
+        941
+      ],
+      "web_path": "assets/images/nord-house/loft-bedroom.webp",
+      "web_size": [
+        1672,
+        941
+      ],
+      "bytes": 368354,
+      "sha256": "404570f5d70d4376e884f70eb7a0b7c25011ecede29c085893971f717200d2df",
+      "review": "Предварительный просмотр контактного листа; пространственная согласованность и проверка при 100% не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "villa-kitchen",
+      "source": "генерация OpenAI по изображению объекта",
+      "original": "/workspace/ELENIUM-originals/nord-house/villa-kitchen.png",
+      "native_size": [
+        1672,
+        941
+      ],
+      "web_path": "assets/images/nord-house/villa-kitchen.webp",
+      "web_size": [
+        1672,
+        941
+      ],
+      "bytes": 317674,
+      "sha256": "9594c0f142a345c7781ba8b63c682ec0e77dd02902bb3ab03f28b759df99732b",
+      "review": "Предварительный просмотр контактного листа; пространственная согласованность и проверка при 100% не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "villa-bedroom",
+      "source": "генерация OpenAI по изображению объекта",
+      "original": "/workspace/ELENIUM-originals/nord-house/villa-bedroom.png",
+      "native_size": [
+        1672,
+        941
+      ],
+      "web_path": "assets/images/nord-house/villa-bedroom.webp",
+      "web_size": [
+        1672,
+        941
+      ],
+      "bytes": 350808,
+      "sha256": "17b852e6ddf267129f18830616ad0c4e24aee3027b35a403c411677b1f901aeb",
+      "review": "Предварительный просмотр контактного листа; пространственная согласованность и проверка при 100% не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "sky-kitchen",
+      "source": "генерация OpenAI по изображению объекта",
+      "original": "/workspace/ELENIUM-originals/nord-house/sky-kitchen.png",
+      "native_size": [
+        1672,
+        941
+      ],
+      "web_path": "assets/images/nord-house/sky-kitchen.webp",
+      "web_size": [
+        1672,
+        941
+      ],
+      "bytes": 255720,
+      "sha256": "e1bc45421a8edf8319f048ba8c2ff7fbd34b9e9c67bcf47dea409d3df16efc9e",
+      "review": "Предварительный просмотр контактного листа; пространственная согласованность и проверка при 100% не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "sky-bedroom",
+      "source": "генерация OpenAI по изображению объекта",
+      "original": "/workspace/ELENIUM-originals/nord-house/sky-bedroom.png",
+      "native_size": [
+        1672,
+        941
+      ],
+      "web_path": "assets/images/nord-house/sky-bedroom.webp",
+      "web_size": [
+        1672,
+        941
+      ],
+      "bytes": 263660,
+      "sha256": "31dc773cce0c43976c86cc0b8e450613265715db362837a6bf4600cc9fa65e9d",
+      "review": "Предварительный просмотр контактного листа; пространственная согласованность и проверка при 100% не завершены"
     }
   ]
 }
