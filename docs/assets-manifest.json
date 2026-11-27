@@ -738,6 +738,60 @@
       "bytes": 250068,
       "sha256": "8eb704491f44f300407636c79329289fdd38e28948b41ddf261daac1184befac",
       "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "white-smile",
+      "entity": "therapy",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/white-smile/therapy.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "web_path": "assets/images/white-smile/therapy.webp",
+      "web_size": [
+        1536,
+        1024
+      ],
+      "bytes": 117862,
+      "sha256": "ad294a2574f76cfb90cf642b72ad990463a6c8d6554e97c8d1b64a1548e36918",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "white-smile",
+      "entity": "implant",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/white-smile/implant.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "web_path": "assets/images/white-smile/implant.webp",
+      "web_size": [
+        1536,
+        1024
+      ],
+      "bytes": 105916,
+      "sha256": "d74773408078e472522be8fcef556a818f489b4c4ce404ccbb75ec9bb2e513a9",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "white-smile",
+      "entity": "ortho",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/white-smile/ortho.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "web_path": "assets/images/white-smile/ortho.webp",
+      "web_size": [
+        1536,
+        1024
+      ],
+      "bytes": 112056,
+      "sha256": "5c44b04d34ffb4f76b7c3149ddf4a2b92d55dae5919637e13b915a5b2ee1ea7f",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
     }
   ]
 }
