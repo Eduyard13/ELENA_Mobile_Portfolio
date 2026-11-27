@@ -28,7 +28,7 @@ with sync_playwright() as playwright:
             if project == 'w':
                 page.locator('#screen [data-act="doctor:d3"]').click()
                 page.locator('#screen [data-act="go:date"]').click()
-            page.locator('#screen .day.avail').first.click()
+            page.locator('#screen .day.avail').last.click()
             page.locator('#screen [data-act="go:time"]').click()
             page.locator('#screen [data-act^="time:"]').first.click()
             page.locator('#screen [data-act="go:review"]').click()
