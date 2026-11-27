@@ -218,6 +218,7 @@ render=function(){oldRender4();const p=document.querySelector('#screen .page');i
 if(view==='profile')p.insertAdjacentHTML('beforeend',row('Мои обращения','История обратной связи','go:contacthistory','bell'));
 if(web){const nav=document.getElementById('nav');nav.insertAdjacentHTML('beforeend',`<button class="business-link" data-act="go:business">${biz().sections[0][0]}</button><button class="business-link contact-nav" data-act="go:contact">Связаться</button>`);let f=document.getElementById('webfooter');if(f){f.className='biz-footer';f.innerHTML=footerMarkup();f.hidden=false}}else{let f=document.getElementById('webfooter');if(f)f.hidden=true;if(view==='home'||view==='business')p.insertAdjacentHTML('beforeend',`<div class="biz-section">${footerMarkup().replace(/^/,'<div class="biz-footer">')}</div></div>`)}let w=document.getElementById('bizwidget');if(!w){w=document.createElement('button');w.id='bizwidget';w.className='biz-widget';w.dataset.act='go:contact';w.setAttribute('aria-label','Связаться с нами');w.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4h16v12H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg>';document.getElementById('phone').append(w)}w.hidden=['contact','contactdone','checkout','review','confirmation'].includes(view);if(view==='mortgage')mortgageCalc()};
 // Details belong to the same catalog entities in both display formats.
+const menuWeights={scallop:'180 г',tartar:'150 г',pasta:'250 г',steak:'280 г',dessert:'150 г',salad:'180 г',soup:'250 г',risotto:'250 г',berry:'150 г'};
 const menuDetails={
   scallop:['Морские гребешки, цветная капуста, сезонные овощи, зелень','Моллюски, молочные продукты'],
   tartar:['Тунец, авокадо, цитрус, зелень','Рыба'],
@@ -249,7 +250,7 @@ render=function(){
   let content='';
   if(key==='v' && menuDetails[selectedItem[0]]){
     const [ingredients,allergens]=menuDetails[selectedItem[0]];
-    content=`<section class="panel"><h3>Состав</h3><p>${esc(ingredients)}</p><h3>Аллергены</h3><p>${esc(allergens)}</p><p class="note">Состав и возможные следы аллергенов необходимо уточнять у ресторана.</p></section>`;
+    content=`<section class="panel">${sum('Вес порции',menuWeights[selectedItem[0]])}<h3>Состав</h3><p>${esc(ingredients)}</p><h3>Аллергены</h3><p>${esc(allergens)}</p><p class="note">Вес и состав приведены для авторского проекта. Аллергены и возможные следы необходимо уточнять у ресторана.</p></section>`;
   }else if(key==='w' && serviceDetails[selectedItem[0]]){
     const [includes,description]=serviceDetails[selectedItem[0]];
     content=`<section class="panel"><h3>Что включает обращение</h3><p>${esc(includes)}</p><h3>Как проходит консультация</h3><p>${esc(description)}</p><p class="note">Информация носит ознакомительный характер. Показания и лечение определяет врач.</p></section>`;
