@@ -306,13 +306,31 @@ document.addEventListener('keydown',event=>{
     openPropertyGallery();
   }
 });
+const renderWithContactDraft=render;
+render=function(){
+  renderWithContactDraft();
+  const form=document.getElementById('contactform');
+  if(!form||!s().contactDraft)return;
+  for(const [name,value] of Object.entries(s().contactDraft)){
+    const field=form.elements.namedItem(name);
+    if(field)field.value=value;
+  }
+};
+function saveContactDraft(event){
+  const form=event.target.closest('#contactform');
+  if(!form)return;
+  s().contactDraft=Object.fromEntries(new FormData(form));
+  save();
+}
+document.addEventListener('input',saveContactDraft);
+document.addEventListener('change',saveContactDraft);
 // Navigate only inside the selected website: pin its header, never jump to the portfolio header.
 function anchorProject(wasInside,oldY){if(format!=='web')return;const el=document.getElementById('phone');const top=el.getBoundingClientRect().top+window.scrollY;const target=wasInside?Math.max(0,top):Math.min(oldY,Math.max(0,top));window.scrollTo({top:target,behavior:'instant'})}
 go=function(v){const el=document.getElementById('phone'),y=window.scrollY,inside=el.getBoundingClientRect().top<=12;last=view;view=v;closemodal();render();document.getElementById('screen').scrollTop=0;anchorProject(inside,y)};
 selectProject=function(k){const el=document.getElementById('phone'),y=window.scrollY,inside=el.getBoundingClientRect().top<=12;closemodal();document.getElementById('toast').classList.remove('show');key=k;view='home';last='home';render();document.getElementById('screen').scrollTop=0;anchorProject(inside,y)};
 document.addEventListener('change',e=>{if(e.target.id==='sortcatalog'||e.target.id==='budgetcatalog'){s()[e.target.id==='sortcatalog'?'sort':'budget']=e.target.value;document.getElementById('results').innerHTML=results();save()}});
 document.addEventListener('input',e=>{if(/^mort(Price|Down|Rate|Years)$/.test(e.target.id))mortgageCalc()});
-document.addEventListener('submit',e=>{if(e.target.id!=='contactform')return;e.preventDefault();const f=new FormData(e.target);const message=String(f.get('message')||'').trim();if(!message)return;s().contacts??=[];s().lastContact=makeid();s().contacts.unshift({id:s().lastContact,topic:String(f.get('topic')),message,date:new Date().toLocaleDateString('ru-RU')});save();go('contactdone')});
+document.addEventListener('submit',e=>{if(e.target.id!=='contactform')return;e.preventDefault();const f=new FormData(e.target);const message=String(f.get('message')||'').trim();if(!message)return;s().contacts??=[];s().lastContact=makeid();s().contacts.unshift({id:s().lastContact,topic:String(f.get('topic')),message,date:new Date().toLocaleDateString('ru-RU')});delete s().contactDraft;save();go('contactdone')});
 
 render();
 </script></body></html>
