@@ -1121,6 +1121,63 @@
       "bytes": 271354,
       "sha256": "70cbda86df7160e62bc1641767ea0946e46dde718c2076fb735f30a65b7d491f",
       "review": "Предварительный визуальный просмотр; полная приёмка не завершена"
+    },
+    {
+      "project": "white-smile",
+      "entity": "d1",
+      "role": "условный портрет специалиста",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/white-smile/d1.png",
+      "native_size": [
+        1312,
+        1199
+      ],
+      "web_path": "assets/images/white-smile/d1.webp",
+      "web_size": [
+        1312,
+        1199
+      ],
+      "bytes": 110326,
+      "sha256": "63dc0525597b096710829aead9f3dac4c190a53d7cc93edb03f2acc6f71d6acf",
+      "review": "Предварительный просмотр контактного листа; полная приёмка не завершена"
+    },
+    {
+      "project": "white-smile",
+      "entity": "d2",
+      "role": "условный портрет специалиста",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/white-smile/d2.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "web_path": "assets/images/white-smile/d2.webp",
+      "web_size": [
+        1536,
+        1024
+      ],
+      "bytes": 86246,
+      "sha256": "e48c130b130035b71bad700fde6b7b28182e176faa7d12355d440467e2ad0325",
+      "review": "Предварительный просмотр контактного листа; полная приёмка не завершена"
+    },
+    {
+      "project": "white-smile",
+      "entity": "d3",
+      "role": "условный портрет специалиста",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/white-smile/d3.png",
+      "native_size": [
+        1312,
+        1199
+      ],
+      "web_path": "assets/images/white-smile/d3.webp",
+      "web_size": [
+        1312,
+        1199
+      ],
+      "bytes": 110748,
+      "sha256": "90b912fc10d59c2c9efa35fdbe695edd328e83248406e8644e8c3260bd039a0f",
+      "review": "Предварительный просмотр контактного листа; полная приёмка не завершена"
     }
   ]
 }
