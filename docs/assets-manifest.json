@@ -582,6 +582,162 @@
       "bytes": 46244,
       "sha256": "4c41643f4936b101986a8e1e7cfc7afa71274f8d422a82347102820feabf7bb7",
       "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "apt",
+      "role": "условная схема планировки",
+      "source": "векторная схема создана для авторского проекта",
+      "type": "svg",
+      "web_path": "assets/images/nord-house/apt-plan.svg",
+      "bytes": 1785,
+      "sha256": "e0ee43e48384f4554a7217f40acafc40ba023d46959715c2c35704c30c74adfb",
+      "review": "проверена загрузка; точные строительные размеры не заявлены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "house",
+      "role": "условная схема планировки",
+      "source": "векторная схема создана для авторского проекта",
+      "type": "svg",
+      "web_path": "assets/images/nord-house/house-plan.svg",
+      "bytes": 2072,
+      "sha256": "904700ec0aae2e367e80074b6eec625efadfdc0a0a3bace8e7f85485f512fecc",
+      "review": "проверена загрузка; точные строительные размеры не заявлены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "loft",
+      "role": "условная схема планировки",
+      "source": "векторная схема создана для авторского проекта",
+      "type": "svg",
+      "web_path": "assets/images/nord-house/loft-plan.svg",
+      "bytes": 1551,
+      "sha256": "a06073aed50c03ef4ada85ce63917afaa3a9e50a0e5514956fbe510cb6d03727",
+      "review": "проверена загрузка; точные строительные размеры не заявлены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "pent",
+      "role": "условная схема планировки",
+      "source": "векторная схема создана для авторского проекта",
+      "type": "svg",
+      "web_path": "assets/images/nord-house/pent-plan.svg",
+      "bytes": 2029,
+      "sha256": "ec5541c7899dd98216d0d097cb4516ba2628533599082a269ebe47ca4213ca37",
+      "review": "проверена загрузка; точные строительные размеры не заявлены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "sky",
+      "role": "условная схема планировки",
+      "source": "векторная схема создана для авторского проекта",
+      "type": "svg",
+      "web_path": "assets/images/nord-house/sky-plan.svg",
+      "bytes": 2030,
+      "sha256": "ad3f030216fe3b30886347091f627190a5a1d4d48fba58cf7898f386a35ac9af",
+      "review": "проверена загрузка; точные строительные размеры не заявлены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "villa",
+      "role": "условная схема планировки",
+      "source": "векторная схема создана для авторского проекта",
+      "type": "svg",
+      "web_path": "assets/images/nord-house/villa-plan.svg",
+      "bytes": 2069,
+      "sha256": "7f94787632916986ef8957895533ca20c6aadcb0325f54c0c4577457e059d173",
+      "review": "проверена загрузка; точные строительные размеры не заявлены"
+    },
+    {
+      "project": "veranda",
+      "entity": "scallop",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/veranda/scallop.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "web_path": "assets/images/veranda/scallop.webp",
+      "web_size": [
+        1536,
+        1024
+      ],
+      "bytes": 340000,
+      "sha256": "33db9f4dac6b57bc7a95ec117ab0c3bb04936f6067c75187b09a19562ab47bd1",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "veranda",
+      "entity": "tartar",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/veranda/tartar.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "web_path": "assets/images/veranda/tartar.webp",
+      "web_size": [
+        1536,
+        1024
+      ],
+      "bytes": 244250,
+      "sha256": "24795f5d37ed7c9cd05ba28743e656bf39a4ffb80dcb7f35a21d5dfd649ac1d9",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "veranda",
+      "entity": "pasta",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/veranda/pasta.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "web_path": "assets/images/veranda/pasta.webp",
+      "web_size": [
+        1536,
+        1024
+      ],
+      "bytes": 285102,
+      "sha256": "0788a9350250fa8bc7be5c37b63b00f931659f860bab982b3f1b6d75984cc09c",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "veranda",
+      "entity": "steak",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/veranda/steak.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "web_path": "assets/images/veranda/steak.webp",
+      "web_size": [
+        1536,
+        1024
+      ],
+      "bytes": 331052,
+      "sha256": "e6648a2dc89b27c8c4ded793d795c1cbb6405232b3797ee0c1329ca53abfca91",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "veranda",
+      "entity": "dessert",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/veranda/dessert.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "web_path": "assets/images/veranda/dessert.webp",
+      "web_size": [
+        1536,
+        1024
+      ],
+      "bytes": 250068,
+      "sha256": "8eb704491f44f300407636c79329289fdd38e28948b41ddf261daac1184befac",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
     }
   ]
 }
