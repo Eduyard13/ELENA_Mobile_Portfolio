@@ -1,0 +1,587 @@
+{
+  "status": "неполный аудит, не является подтверждением графической приёмки",
+  "assets": [
+    {
+      "project": "veranda",
+      "entity": "salad",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/veranda/salad.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "web_path": "assets/images/veranda/salad.webp",
+      "web_size": [
+        1536,
+        1024
+      ],
+      "bytes": 378582,
+      "sha256": "0ee82dc474f66a957b97b9f566780337a029e73939fc0ac0ed3c88cfc01f31a6",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "veranda",
+      "entity": "soup",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/veranda/soup.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "web_path": "assets/images/veranda/soup.webp",
+      "web_size": [
+        1536,
+        1024
+      ],
+      "bytes": 266484,
+      "sha256": "ecbdc88298b9232e124ce87ef342867ccfa631fd00e38040308cc0784ffc6de1",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "veranda",
+      "entity": "risotto",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/veranda/risotto.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "web_path": "assets/images/veranda/risotto.webp",
+      "web_size": [
+        1536,
+        1024
+      ],
+      "bytes": 353272,
+      "sha256": "70d6c4106b47eb2c0261d84b14538de6a04fd51367f0dc43c6e6f8768536a92c",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "veranda",
+      "entity": "berry",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/veranda/berry.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "web_path": "assets/images/veranda/berry.webp",
+      "web_size": [
+        1536,
+        1024
+      ],
+      "bytes": 282282,
+      "sha256": "4067d2507aef40dbfdf9f039843f4115510006a4bcb91bc67bc7ee83129aef71",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "white-smile",
+      "entity": "hygiene",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/white-smile/hygiene.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "web_path": "assets/images/white-smile/hygiene.webp",
+      "web_size": [
+        1536,
+        1024
+      ],
+      "bytes": 118338,
+      "sha256": "990505eb7b11d99f7daf8fa69689aa8af253dd09e74355d1fd11bafeefe68ef6",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "white-smile",
+      "entity": "diagnostics",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/white-smile/diagnostics.png",
+      "native_size": [
+        1672,
+        941
+      ],
+      "web_path": "assets/images/white-smile/diagnostics.webp",
+      "web_size": [
+        1672,
+        941
+      ],
+      "bytes": 91722,
+      "sha256": "71e6fa92f17e3ecde6c817939bbd0fc8bd7b804c831d2fc99fb2882d24003019",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "white-smile",
+      "entity": "crown",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/white-smile/crown.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "web_path": "assets/images/white-smile/crown.webp",
+      "web_size": [
+        1536,
+        1024
+      ],
+      "bytes": 114798,
+      "sha256": "5f2ed9f8529cb7ce492e595b82b8c8bb040b1b45e798873f68a6c190a9932089",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "white-smile",
+      "entity": "aligner",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/white-smile/aligner.png",
+      "native_size": [
+        1672,
+        941
+      ],
+      "web_path": "assets/images/white-smile/aligner.webp",
+      "web_size": [
+        1672,
+        941
+      ],
+      "bytes": 93150,
+      "sha256": "69ffc19ed6bad8f025504135286311cef706bcb5b6beccb549aa7cf9c1a1ac0f",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "white-smile",
+      "entity": "orthodontist",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/white-smile/orthodontist.png",
+      "native_size": [
+        1199,
+        1312
+      ],
+      "web_path": "assets/images/white-smile/orthodontist.webp",
+      "web_size": [
+        1199,
+        1312
+      ],
+      "bytes": 108528,
+      "sha256": "44ed8605029227454f51c5409664cb7750caae3071275c7f4758160196c81cbf",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "loft",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/nord-house/loft.png",
+      "native_size": [
+        1672,
+        941
+      ],
+      "web_path": "assets/images/nord-house/loft.webp",
+      "web_size": [
+        1672,
+        941
+      ],
+      "bytes": 380546,
+      "sha256": "0cbe3361682b2da9c3bcf7d566b875b3a50fa3a5ec8172f156d21d0b10fa8bcd",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "villa",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/nord-house/villa.png",
+      "native_size": [
+        1672,
+        941
+      ],
+      "web_path": "assets/images/nord-house/villa.webp",
+      "web_size": [
+        1672,
+        941
+      ],
+      "bytes": 579176,
+      "sha256": "c0ec4adfa349cb36222ed133ebec846e69a7f178f7ec90d040011824aab0acd0",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "sky",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/nord-house/sky.png",
+      "native_size": [
+        1672,
+        941
+      ],
+      "web_path": "assets/images/nord-house/sky.webp",
+      "web_size": [
+        1672,
+        941
+      ],
+      "bytes": 265746,
+      "sha256": "df5cd7bfe01d1f87c7f90cb53db80e6a5e9b7d8dee19fb20956c0e21dcdd8230",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "apt-interior",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/nord-house/apt-interior.png",
+      "native_size": [
+        1821,
+        864
+      ],
+      "web_path": "assets/images/nord-house/apt-interior.webp",
+      "web_size": [
+        1821,
+        864
+      ],
+      "bytes": 226240,
+      "sha256": "86cd67bee4a0d3094ddfc76a0026ce12f88fb5644e0b93e6b4d687808be1b909",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "house-interior",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/nord-house/house-interior.png",
+      "native_size": [
+        1763,
+        892
+      ],
+      "web_path": "assets/images/nord-house/house-interior.webp",
+      "web_size": [
+        1763,
+        892
+      ],
+      "bytes": 392106,
+      "sha256": "99270c02edad67659d02769f646b386bf5c60a97468c52db75e02317d32c2bea",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "pent-interior",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/nord-house/pent-interior.png",
+      "native_size": [
+        1796,
+        876
+      ],
+      "web_path": "assets/images/nord-house/pent-interior.webp",
+      "web_size": [
+        1796,
+        876
+      ],
+      "bytes": 284950,
+      "sha256": "2378b92883c2ff94d2a809495408bc5dbb0277a19bec46c0139c1cab03014732",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "loft-interior",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/nord-house/loft-interior.png",
+      "native_size": [
+        1672,
+        941
+      ],
+      "web_path": "assets/images/nord-house/loft-interior.webp",
+      "web_size": [
+        1672,
+        941
+      ],
+      "bytes": 338126,
+      "sha256": "f32b11f1313fc4bac19bd5081e1ac53330f3a9ecb9516d53e1e80f297d0b8126",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "villa-interior",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/nord-house/villa-interior.png",
+      "native_size": [
+        1672,
+        941
+      ],
+      "web_path": "assets/images/nord-house/villa-interior.webp",
+      "web_size": [
+        1672,
+        941
+      ],
+      "bytes": 401972,
+      "sha256": "09b0df5adfa61fb41b306cc268eb8152663c22b4ae792db444c036c68e2f4b8c",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "sky-interior",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/nord-house/sky-interior.png",
+      "native_size": [
+        1672,
+        941
+      ],
+      "web_path": "assets/images/nord-house/sky-interior.webp",
+      "web_size": [
+        1672,
+        941
+      ],
+      "bytes": 300740,
+      "sha256": "4a5b054cf1bbfd23497c7432f9f54a75b3c44411ce20be25ea011bd604c7dfa7",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "entity": "vhero",
+      "source": "ресурс исходного репозитория",
+      "embedded_in": "index.html",
+      "type": "webp",
+      "native_size_unverified": [
+        764,
+        337
+      ],
+      "bytes": 116848,
+      "sha256": "3d5057f38ad1be963cb9e55e15bb11dabc7dee529bc366076283ed73ee3e9bd2",
+      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    },
+    {
+      "entity": "vstart",
+      "source": "ресурс исходного репозитория",
+      "embedded_in": "index.html",
+      "type": "webp",
+      "native_size_unverified": [
+        764,
+        337
+      ],
+      "bytes": 89876,
+      "sha256": "303590b282b45cd8a87859c73cb9e580d2d9398ed0e7ff8ad3214f9ff5d229c2",
+      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    },
+    {
+      "entity": "vpasta",
+      "source": "ресурс исходного репозитория",
+      "embedded_in": "index.html",
+      "type": "webp",
+      "native_size_unverified": [
+        764,
+        337
+      ],
+      "bytes": 120442,
+      "sha256": "0fdf7e127d485bc7cbdc9ffdee9e9e0fcdd034b14ccc69ec906347275b723d1e",
+      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    },
+    {
+      "entity": "vdess",
+      "source": "ресурс исходного репозитория",
+      "embedded_in": "index.html",
+      "type": "webp",
+      "native_size_unverified": [
+        764,
+        337
+      ],
+      "bytes": 100716,
+      "sha256": "8e06acd95c377c3a5df4b316af479f13ef80317df264fed85c2c439ebb24c094",
+      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    },
+    {
+      "entity": "vsteak",
+      "source": "ресурс исходного репозитория",
+      "embedded_in": "index.html",
+      "type": "webp",
+      "native_size_unverified": [
+        764,
+        338
+      ],
+      "bytes": 136884,
+      "sha256": "fa38b983e994d53ff0734d95edb714c72a824126fa8cbbd1d3f0a104a00968e5",
+      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    },
+    {
+      "entity": "vroom",
+      "source": "ресурс исходного репозитория",
+      "embedded_in": "index.html",
+      "type": "webp",
+      "native_size_unverified": [
+        764,
+        338
+      ],
+      "bytes": 107486,
+      "sha256": "2fcec8937e6e7599fdcb4c983f00d77067ee318cb25554f4029f7bb9be940b1a",
+      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    },
+    {
+      "entity": "whero",
+      "source": "ресурс исходного репозитория",
+      "embedded_in": "index.html",
+      "type": "webp",
+      "native_size_unverified": [
+        1920,
+        978
+      ],
+      "bytes": 78444,
+      "sha256": "65ce2c4ac770c0ea46e28fb7855dfd076306bfbd29f10ff3f9a101a7925715ca",
+      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    },
+    {
+      "entity": "wdoc1",
+      "source": "ресурс исходного репозитория",
+      "embedded_in": "index.html",
+      "type": "webp",
+      "native_size_unverified": [
+        1920,
+        897
+      ],
+      "bytes": 28310,
+      "sha256": "f96aa42f52fd48891d1a44a0c7b718cd8ab8b36d785b849fd3b9221b038cbe6c",
+      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    },
+    {
+      "entity": "wdoc2",
+      "source": "ресурс исходного репозитория",
+      "embedded_in": "index.html",
+      "type": "webp",
+      "native_size_unverified": [
+        1920,
+        897
+      ],
+      "bytes": 28222,
+      "sha256": "5b750fc68a318ce4a496b4ac4f2d0cd48e5b5772d9573f6a32734dfc8da0b8b1",
+      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    },
+    {
+      "entity": "wdoc3",
+      "source": "ресурс исходного репозитория",
+      "embedded_in": "index.html",
+      "type": "webp",
+      "native_size_unverified": [
+        1920,
+        920
+      ],
+      "bytes": 30922,
+      "sha256": "a5294c65601fbac8b3f3bbf3124e2403601b88b80a3bf08c9acc124b0591f085",
+      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    },
+    {
+      "entity": "wtooth",
+      "source": "ресурс исходного репозитория",
+      "embedded_in": "index.html",
+      "type": "svg+xml",
+      "native_size_unverified": null,
+      "bytes": 2269,
+      "sha256": "9fe6db6befc761202cb613b486093d05f346e61dfa3a225976687412e4325b18",
+      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    },
+    {
+      "entity": "wsmile",
+      "source": "ресурс исходного репозитория",
+      "embedded_in": "index.html",
+      "type": "webp",
+      "native_size_unverified": [
+        1920,
+        1266
+      ],
+      "bytes": 55192,
+      "sha256": "ed3275a7988d3a7c1f632834c40dd35620e59ded2fb4c82834f41f3530285507",
+      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    },
+    {
+      "entity": "wicons1",
+      "source": "ресурс исходного репозитория",
+      "embedded_in": "index.html",
+      "type": "svg+xml",
+      "native_size_unverified": null,
+      "bytes": 1245,
+      "sha256": "2840679561af5904aa890b02be0d886d0c087fce79f967eacfd82bf5b0447f23",
+      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    },
+    {
+      "entity": "wicons2",
+      "source": "ресурс исходного репозитория",
+      "embedded_in": "index.html",
+      "type": "svg+xml",
+      "native_size_unverified": null,
+      "bytes": 2269,
+      "sha256": "a4563cd97ba1e19474a7a2ec6ef345daaf62af83b3d7ef8a811beacacd968e10",
+      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    },
+    {
+      "entity": "wicons3",
+      "source": "ресурс исходного репозитория",
+      "embedded_in": "index.html",
+      "type": "svg+xml",
+      "native_size_unverified": null,
+      "bytes": 4177,
+      "sha256": "9b21a0852f13fd6ca8a98ba24dc702a37a846a7562b62fed836b1180d84f3a20",
+      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    },
+    {
+      "entity": "nhero",
+      "source": "ресурс исходного репозитория",
+      "embedded_in": "index.html",
+      "type": "webp",
+      "native_size_unverified": [
+        1920,
+        750
+      ],
+      "bytes": 144602,
+      "sha256": "838eec9679ed6f083d7558139bf1d1fb45ab90120c1253335ffac9cb8e66b46c",
+      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    },
+    {
+      "entity": "nhouse",
+      "source": "ресурс исходного репозитория",
+      "embedded_in": "index.html",
+      "type": "webp",
+      "native_size_unverified": [
+        855,
+        433
+      ],
+      "bytes": 166320,
+      "sha256": "5bc4b6c7f68201d44457340d920f04dfc991199c447f51325af3cad7be10fd83",
+      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    },
+    {
+      "entity": "napt",
+      "source": "ресурс исходного репозитория",
+      "embedded_in": "index.html",
+      "type": "webp",
+      "native_size_unverified": [
+        1920,
+        910
+      ],
+      "bytes": 52900,
+      "sha256": "b13b919c9d96a53007ea3776253a70000a14fdfe20b7ae2afbb3a13095c47715",
+      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    },
+    {
+      "entity": "npent",
+      "source": "ресурс исходного репозитория",
+      "embedded_in": "index.html",
+      "type": "webp",
+      "native_size_unverified": [
+        1920,
+        936
+      ],
+      "bytes": 52750,
+      "sha256": "5d1fd6a183161104cbf2698b94137ba8328540537c0f998176772cbe669676bd",
+      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    },
+    {
+      "entity": "nplan",
+      "source": "ресурс исходного репозитория",
+      "embedded_in": "index.html",
+      "type": "svg+xml",
+      "native_size_unverified": null,
+      "bytes": 1902,
+      "sha256": "6d737b391f3da17136f4b96462130ed12fc0fc7e944060f30b32638910f6eea1",
+      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    },
+    {
+      "entity": "nteam",
+      "source": "ресурс исходного репозитория",
+      "embedded_in": "index.html",
+      "type": "webp",
+      "native_size_unverified": [
+        1920,
+        953
+      ],
+      "bytes": 46244,
+      "sha256": "4c41643f4936b101986a8e1e7cfc7afa71274f8d422a82347102820feabf7bb7",
+      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+    }
+  ]
+}
