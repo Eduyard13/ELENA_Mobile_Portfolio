@@ -328,7 +328,6 @@
     {
       "entity": "vhero",
       "source": "ресурс исходного репозитория",
-      "embedded_in": "index.html",
       "type": "webp",
       "native_size_unverified": [
         764,
@@ -336,12 +335,13 @@
       ],
       "bytes": 116848,
       "sha256": "3d5057f38ad1be963cb9e55e15bb11dabc7dee529bc366076283ed73ee3e9bd2",
-      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+      "review": "Полная визуальная проверка и происхождение исходника не установлены",
+      "web_path": "assets/images/legacy/vhero.webp",
+      "original": "/workspace/ELENIUM-originals/legacy/vhero.webp"
     },
     {
       "entity": "vstart",
       "source": "ресурс исходного репозитория",
-      "embedded_in": "index.html",
       "type": "webp",
       "native_size_unverified": [
         764,
@@ -349,12 +349,13 @@
       ],
       "bytes": 89876,
       "sha256": "303590b282b45cd8a87859c73cb9e580d2d9398ed0e7ff8ad3214f9ff5d229c2",
-      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+      "review": "Полная визуальная проверка и происхождение исходника не установлены",
+      "web_path": "assets/images/legacy/vstart.webp",
+      "original": "/workspace/ELENIUM-originals/legacy/vstart.webp"
     },
     {
       "entity": "vpasta",
       "source": "ресурс исходного репозитория",
-      "embedded_in": "index.html",
       "type": "webp",
       "native_size_unverified": [
         764,
@@ -362,12 +363,13 @@
       ],
       "bytes": 120442,
       "sha256": "0fdf7e127d485bc7cbdc9ffdee9e9e0fcdd034b14ccc69ec906347275b723d1e",
-      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+      "review": "Полная визуальная проверка и происхождение исходника не установлены",
+      "web_path": "assets/images/legacy/vpasta.webp",
+      "original": "/workspace/ELENIUM-originals/legacy/vpasta.webp"
     },
     {
       "entity": "vdess",
       "source": "ресурс исходного репозитория",
-      "embedded_in": "index.html",
       "type": "webp",
       "native_size_unverified": [
         764,
@@ -375,12 +377,13 @@
       ],
       "bytes": 100716,
       "sha256": "8e06acd95c377c3a5df4b316af479f13ef80317df264fed85c2c439ebb24c094",
-      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+      "review": "Полная визуальная проверка и происхождение исходника не установлены",
+      "web_path": "assets/images/legacy/vdess.webp",
+      "original": "/workspace/ELENIUM-originals/legacy/vdess.webp"
     },
     {
       "entity": "vsteak",
       "source": "ресурс исходного репозитория",
-      "embedded_in": "index.html",
       "type": "webp",
       "native_size_unverified": [
         764,
@@ -388,12 +391,13 @@
       ],
       "bytes": 136884,
       "sha256": "fa38b983e994d53ff0734d95edb714c72a824126fa8cbbd1d3f0a104a00968e5",
-      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+      "review": "Полная визуальная проверка и происхождение исходника не установлены",
+      "web_path": "assets/images/legacy/vsteak.webp",
+      "original": "/workspace/ELENIUM-originals/legacy/vsteak.webp"
     },
     {
       "entity": "vroom",
       "source": "ресурс исходного репозитория",
-      "embedded_in": "index.html",
       "type": "webp",
       "native_size_unverified": [
         764,
@@ -401,12 +405,13 @@
       ],
       "bytes": 107486,
       "sha256": "2fcec8937e6e7599fdcb4c983f00d77067ee318cb25554f4029f7bb9be940b1a",
-      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+      "review": "Полная визуальная проверка и происхождение исходника не установлены",
+      "web_path": "assets/images/legacy/vroom.webp",
+      "original": "/workspace/ELENIUM-originals/legacy/vroom.webp"
     },
     {
       "entity": "whero",
       "source": "ресурс исходного репозитория",
-      "embedded_in": "index.html",
       "type": "webp",
       "native_size_unverified": [
         1920,
@@ -414,12 +419,13 @@
       ],
       "bytes": 78444,
       "sha256": "65ce2c4ac770c0ea46e28fb7855dfd076306bfbd29f10ff3f9a101a7925715ca",
-      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+      "review": "Полная визуальная проверка и происхождение исходника не установлены",
+      "web_path": "assets/images/legacy/whero.webp",
+      "original": "/workspace/ELENIUM-originals/legacy/whero.webp"
     },
     {
       "entity": "wdoc1",
       "source": "ресурс исходного репозитория",
-      "embedded_in": "index.html",
       "type": "webp",
       "native_size_unverified": [
         1920,
@@ -427,12 +433,13 @@
       ],
       "bytes": 28310,
       "sha256": "f96aa42f52fd48891d1a44a0c7b718cd8ab8b36d785b849fd3b9221b038cbe6c",
-      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+      "review": "Полная визуальная проверка и происхождение исходника не установлены",
+      "web_path": "assets/images/legacy/wdoc1.webp",
+      "original": "/workspace/ELENIUM-originals/legacy/wdoc1.webp"
     },
     {
       "entity": "wdoc2",
       "source": "ресурс исходного репозитория",
-      "embedded_in": "index.html",
       "type": "webp",
       "native_size_unverified": [
         1920,
@@ -440,12 +447,13 @@
       ],
       "bytes": 28222,
       "sha256": "5b750fc68a318ce4a496b4ac4f2d0cd48e5b5772d9573f6a32734dfc8da0b8b1",
-      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+      "review": "Полная визуальная проверка и происхождение исходника не установлены",
+      "web_path": "assets/images/legacy/wdoc2.webp",
+      "original": "/workspace/ELENIUM-originals/legacy/wdoc2.webp"
     },
     {
       "entity": "wdoc3",
       "source": "ресурс исходного репозитория",
-      "embedded_in": "index.html",
       "type": "webp",
       "native_size_unverified": [
         1920,
@@ -453,22 +461,24 @@
       ],
       "bytes": 30922,
       "sha256": "a5294c65601fbac8b3f3bbf3124e2403601b88b80a3bf08c9acc124b0591f085",
-      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+      "review": "Полная визуальная проверка и происхождение исходника не установлены",
+      "web_path": "assets/images/legacy/wdoc3.webp",
+      "original": "/workspace/ELENIUM-originals/legacy/wdoc3.webp"
     },
     {
       "entity": "wtooth",
       "source": "ресурс исходного репозитория",
-      "embedded_in": "index.html",
       "type": "svg+xml",
       "native_size_unverified": null,
       "bytes": 2269,
       "sha256": "9fe6db6befc761202cb613b486093d05f346e61dfa3a225976687412e4325b18",
-      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+      "review": "Полная визуальная проверка и происхождение исходника не установлены",
+      "web_path": "assets/images/legacy/wtooth.svg",
+      "original": "/workspace/ELENIUM-originals/legacy/wtooth.svg"
     },
     {
       "entity": "wsmile",
       "source": "ресурс исходного репозитория",
-      "embedded_in": "index.html",
       "type": "webp",
       "native_size_unverified": [
         1920,
@@ -476,42 +486,46 @@
       ],
       "bytes": 55192,
       "sha256": "ed3275a7988d3a7c1f632834c40dd35620e59ded2fb4c82834f41f3530285507",
-      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+      "review": "Полная визуальная проверка и происхождение исходника не установлены",
+      "web_path": "assets/images/legacy/wsmile.webp",
+      "original": "/workspace/ELENIUM-originals/legacy/wsmile.webp"
     },
     {
       "entity": "wicons1",
       "source": "ресурс исходного репозитория",
-      "embedded_in": "index.html",
       "type": "svg+xml",
       "native_size_unverified": null,
       "bytes": 1245,
       "sha256": "2840679561af5904aa890b02be0d886d0c087fce79f967eacfd82bf5b0447f23",
-      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+      "review": "Полная визуальная проверка и происхождение исходника не установлены",
+      "web_path": "assets/images/legacy/wicons1.svg",
+      "original": "/workspace/ELENIUM-originals/legacy/wicons1.svg"
     },
     {
       "entity": "wicons2",
       "source": "ресурс исходного репозитория",
-      "embedded_in": "index.html",
       "type": "svg+xml",
       "native_size_unverified": null,
       "bytes": 2269,
       "sha256": "a4563cd97ba1e19474a7a2ec6ef345daaf62af83b3d7ef8a811beacacd968e10",
-      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+      "review": "Полная визуальная проверка и происхождение исходника не установлены",
+      "web_path": "assets/images/legacy/wicons2.svg",
+      "original": "/workspace/ELENIUM-originals/legacy/wicons2.svg"
     },
     {
       "entity": "wicons3",
       "source": "ресурс исходного репозитория",
-      "embedded_in": "index.html",
       "type": "svg+xml",
       "native_size_unverified": null,
       "bytes": 4177,
       "sha256": "9b21a0852f13fd6ca8a98ba24dc702a37a846a7562b62fed836b1180d84f3a20",
-      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+      "review": "Полная визуальная проверка и происхождение исходника не установлены",
+      "web_path": "assets/images/legacy/wicons3.svg",
+      "original": "/workspace/ELENIUM-originals/legacy/wicons3.svg"
     },
     {
       "entity": "nhero",
       "source": "ресурс исходного репозитория",
-      "embedded_in": "index.html",
       "type": "webp",
       "native_size_unverified": [
         1920,
@@ -519,12 +533,13 @@
       ],
       "bytes": 144602,
       "sha256": "838eec9679ed6f083d7558139bf1d1fb45ab90120c1253335ffac9cb8e66b46c",
-      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+      "review": "Полная визуальная проверка и происхождение исходника не установлены",
+      "web_path": "assets/images/legacy/nhero.webp",
+      "original": "/workspace/ELENIUM-originals/legacy/nhero.webp"
     },
     {
       "entity": "nhouse",
       "source": "ресурс исходного репозитория",
-      "embedded_in": "index.html",
       "type": "webp",
       "native_size_unverified": [
         855,
@@ -532,12 +547,13 @@
       ],
       "bytes": 166320,
       "sha256": "5bc4b6c7f68201d44457340d920f04dfc991199c447f51325af3cad7be10fd83",
-      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+      "review": "Полная визуальная проверка и происхождение исходника не установлены",
+      "web_path": "assets/images/legacy/nhouse.webp",
+      "original": "/workspace/ELENIUM-originals/legacy/nhouse.webp"
     },
     {
       "entity": "napt",
       "source": "ресурс исходного репозитория",
-      "embedded_in": "index.html",
       "type": "webp",
       "native_size_unverified": [
         1920,
@@ -545,12 +561,13 @@
       ],
       "bytes": 52900,
       "sha256": "b13b919c9d96a53007ea3776253a70000a14fdfe20b7ae2afbb3a13095c47715",
-      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+      "review": "Полная визуальная проверка и происхождение исходника не установлены",
+      "web_path": "assets/images/legacy/napt.webp",
+      "original": "/workspace/ELENIUM-originals/legacy/napt.webp"
     },
     {
       "entity": "npent",
       "source": "ресурс исходного репозитория",
-      "embedded_in": "index.html",
       "type": "webp",
       "native_size_unverified": [
         1920,
@@ -558,22 +575,24 @@
       ],
       "bytes": 52750,
       "sha256": "5d1fd6a183161104cbf2698b94137ba8328540537c0f998176772cbe669676bd",
-      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+      "review": "Полная визуальная проверка и происхождение исходника не установлены",
+      "web_path": "assets/images/legacy/npent.webp",
+      "original": "/workspace/ELENIUM-originals/legacy/npent.webp"
     },
     {
       "entity": "nplan",
       "source": "ресурс исходного репозитория",
-      "embedded_in": "index.html",
       "type": "svg+xml",
       "native_size_unverified": null,
       "bytes": 1902,
       "sha256": "6d737b391f3da17136f4b96462130ed12fc0fc7e944060f30b32638910f6eea1",
-      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+      "review": "Полная визуальная проверка и происхождение исходника не установлены",
+      "web_path": "assets/images/legacy/nplan.svg",
+      "original": "/workspace/ELENIUM-originals/legacy/nplan.svg"
     },
     {
       "entity": "nteam",
       "source": "ресурс исходного репозитория",
-      "embedded_in": "index.html",
       "type": "webp",
       "native_size_unverified": [
         1920,
@@ -581,7 +600,9 @@
       ],
       "bytes": 46244,
       "sha256": "4c41643f4936b101986a8e1e7cfc7afa71274f8d422a82347102820feabf7bb7",
-      "review": "Полная визуальная проверка и происхождение исходника не установлены"
+      "review": "Полная визуальная проверка и происхождение исходника не установлены",
+      "web_path": "assets/images/legacy/nteam.webp",
+      "original": "/workspace/ELENIUM-originals/legacy/nteam.webp"
     },
     {
       "project": "nord-house",

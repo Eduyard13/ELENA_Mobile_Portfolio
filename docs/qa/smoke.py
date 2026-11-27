@@ -17,9 +17,11 @@ with sync_playwright() as playwright:
                 ids = page.evaluate('items().map(item => item[0])')
                 for item_id in ids:
                     page.evaluate("id => {s().selected=id; s().photo=0; go('detail')}", item_id)
-                    assert page.locator('#screen .detailphoto').evaluate(
-                        'image => image.complete && image.naturalWidth > 0'
-                    ), (project, mode, item_id)
+                    photo = page.locator('#screen .detailphoto')
+                    photo.scroll_into_view_if_needed()
+                    page.wait_for_function(
+                        """() => {const image = document.querySelector('#screen .detailphoto'); return image && image.complete && image.naturalWidth > 0}"""
+                    )
                 page.evaluate("go('catalog')")
                 page.locator('#search').fill('несуществующий поисковый запрос')
                 assert 'Ничего не найдено' in page.locator('#results').inner_text()
