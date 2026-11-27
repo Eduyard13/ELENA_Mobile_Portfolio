@@ -232,6 +232,7 @@ const menuDetails={
   risotto:['Рис арборио, грибы, пармезан','Молочные продукты'],
   berry:['Сезонные ягоды, крем','Молочные продукты']
 };
+const serviceUnits={therapy:'за лечение одного зуба',implant:'за установку одного импланта',ortho:'за консультацию',esthetic:'за консультацию и процедуру',hygiene:'за процедуру',diagnostics:'за первичную консультацию',crown:'за одну коронку',aligner:'за консультацию'};
 const serviceDetails={
   therapy:['Осмотр и обсуждение состояния зубов','Врач определяет необходимые диагностические и лечебные действия после осмотра.'],
   implant:['Консультация по восстановлению зубного ряда','После осмотра врач обсуждает варианты восстановления, необходимые обследования и ограничения.'],
@@ -255,7 +256,7 @@ render=function(){
     content=`<section class="panel">${sum('Вес порции',menuWeights[selectedItem[0]])}<h3>Состав</h3><p>${esc(ingredients)}</p><h3>Аллергены</h3><p>${esc(allergens)}</p><p class="note">Вес и состав приведены для авторского проекта. Аллергены и возможные следы необходимо уточнять у ресторана.</p></section>`;
   }else if(key==='w' && serviceDetails[selectedItem[0]]){
     const [includes,description]=serviceDetails[selectedItem[0]];
-    content=`<section class="panel"><h3>Что включает обращение</h3><p>${esc(includes)}</p><h3>Как проходит консультация</h3><p>${esc(description)}</p><p class="note">Информация носит ознакомительный характер. Показания и лечение определяет врач.</p></section>`;
+    content=`<section class="panel">${sum('Единица стоимости',serviceUnits[selectedItem[0]])}<h3>Что включает обращение</h3><p>${esc(includes)}</p><h3>Как проходит консультация</h3><p>${esc(description)}</p><p class="note">Стоимость приведена для авторского проекта и уточняется после консультации. Показания и лечение определяет врач.</p></section>`;
   }else if(key==='n'){
     const area=Number.parseFloat(selectedItem[2]);
     if(Number.isFinite(area)&&area>0){
