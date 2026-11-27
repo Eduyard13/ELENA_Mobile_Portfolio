@@ -1062,6 +1062,44 @@
       "bytes": 263660,
       "sha256": "31dc773cce0c43976c86cc0b8e450613265715db362837a6bf4600cc9fa65e9d",
       "review": "Предварительный просмотр контактного листа; пространственная согласованность и проверка при 100% не завершены"
+    },
+    {
+      "project": "veranda",
+      "entity": "hero",
+      "role": "общий вид ресторана",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/veranda/hero.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "web_path": "assets/images/veranda/hero.webp",
+      "web_size": [
+        1536,
+        1024
+      ],
+      "bytes": 337410,
+      "sha256": "576ea682778fb8bd4e113e78d5b6c28f8361025d631150b94a502bde2ee79bb1",
+      "review": "Предварительный визуальный просмотр; полная приёмка не завершена"
+    },
+    {
+      "project": "veranda",
+      "entity": "room",
+      "role": "общий вид ресторана",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/veranda/room.png",
+      "native_size": [
+        1672,
+        941
+      ],
+      "web_path": "assets/images/veranda/room.webp",
+      "web_size": [
+        1672,
+        941
+      ],
+      "bytes": 271354,
+      "sha256": "70cbda86df7160e62bc1641767ea0946e46dde718c2076fb735f30a65b7d491f",
+      "review": "Предварительный визуальный просмотр; полная приёмка не завершена"
     }
   ]
 }
