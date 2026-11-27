@@ -102,7 +102,26 @@ let format=window.innerWidth>650?'web':'mobile';
 function webHome(){const p=c(),isV=key==='v',isN=key==='n';return `<div class="webhero"><div class="lead"><div class="eyebrow">${p.theme}</div><h2>${p.headline}</h2><p>${p.subtitle} ${isV?'Откройте гастрономическое меню и выберите время для особенного вечера.':isN?'Подберите недвижимость, изучите планировки и назначьте личную встречу.':'Выберите услугу, познакомьтесь со специалистами и запишитесь на удобное время.'}</p><div class="buttonrow">${btn(p.main,isN?'go:catalog':'startbook')}${btn(isN?'Записаться на просмотр':p.cat,isN?'startbook':'go:catalog','secondary')}</div></div>${img(p.hero,'',p.brand)}</div><div class="webcontent"><div class="sectionhead"><h3>${isV?'Коллекция вкусов':isN?'Избранные объекты':'Направления клиники'}</h3><button class="textbtn" data-act="go:catalog">Смотреть все →</button></div><div class="cards">${items().slice(0,3).map(tile).join('')}</div>${key==='w'?`<div class="sectionhead"><h3>Команда специалистов</h3></div><div class="webdoctors">${doctors.map(docrow).join('')}</div>`:`<div class="webfeature">${img(isV?'vroom':'nteam')}<div><h3>${isV?'Время для особенного вечера':'Пространство с характером'}</h3><p>${isV?'Выберите дату, время и количество гостей — всё в одном удобном сервисе.':'Изучите объекты и планировки, сохраните понравившиеся и назначьте просмотр.'}</p>${btn(isV?'Забронировать стол':'Назначить просмотр','startbook')}</div></div>`}</div>`}
 const mobileRender=render;
 render=function(){mobileRender();document.body.classList.toggle('webmode',format==='web');document.querySelectorAll('[data-format]').forEach(b=>{b.classList.toggle('active',b.dataset.format===format);b.setAttribute('aria-pressed',String(b.dataset.format===format))});const page=document.querySelector('#screen .page');page.dataset.view=view;if(format==='web'){const nav=document.getElementById('nav');nav.insertAdjacentHTML('afterbegin',`<button class="webbrand" data-act="go:home">${c().brand}<small>${c().theme}</small></button>`);if(view==='home')page.innerHTML=webHome();if(view==='detail'){const h=page.querySelector('.rowhead'),pic=page.querySelector('.detailphoto'),gallery=page.querySelector('.gallery');if(h&&pic){const grid=document.createElement('div'),media=document.createElement('div'),info=document.createElement('div');grid.className='detailgrid';media.append(pic);if(gallery)media.append(gallery);Array.from(page.children).filter(n=>n!==h).forEach(n=>info.append(n));grid.append(media,info);page.append(grid)}}let foot=document.getElementById('webfooter');if(!foot){foot=document.createElement('div');foot.id='webfooter';foot.className='webfooter';document.getElementById('phone').append(foot)}foot.innerHTML=`<span>${c().brand} · ${c().theme}</span><span>Интерфейс работает в браузере. Заявки и платежи не отправляются.</span>`;foot.hidden=false}else{const foot=document.getElementById('webfooter');if(foot)foot.hidden=true}};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-format]');if(!b)return;format=b.dataset.format;closemodal();render();document.getElementById('screen').scrollTop=0});
+document.addEventListener('click',e=>{
+  const button=e.target.closest('[data-format]');
+  if(!button || button.dataset.format===format)return;
+  const screen=document.getElementById('screen');
+  const scrollTop=screen.scrollTop;
+  const fields=Array.from(screen.querySelectorAll('input, select, textarea')).map(field=>({
+    id:field.id, name:field.name, value:field.value, checked:field.checked
+  }));
+  format=button.dataset.format;
+  render();
+  const newFields=screen.querySelectorAll('input, select, textarea');
+  fields.forEach((saved,index)=>{
+    const field=newFields[index];
+    if(field && field.id===saved.id && field.name===saved.name){
+      field.value=saved.value;
+      field.checked=saved.checked;
+    }
+  });
+  screen.scrollTop=scrollTop;
+});
 
 
 const baseRender=render;
