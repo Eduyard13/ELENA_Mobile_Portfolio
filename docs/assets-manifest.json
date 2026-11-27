@@ -792,6 +792,60 @@
       "bytes": 112056,
       "sha256": "5c44b04d34ffb4f76b7c3149ddf4a2b92d55dae5919637e13b915a5b2ee1ea7f",
       "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "apt",
+      "source": "генерация OpenAI по изображению исходного репозитория",
+      "original": "/workspace/ELENIUM-originals/nord-house/apt.png",
+      "native_size": [
+        1821,
+        864
+      ],
+      "web_path": "assets/images/nord-house/apt.webp",
+      "web_size": [
+        1821,
+        864
+      ],
+      "bytes": 299408,
+      "sha256": "597cf52400326bef4bc082807e477bcceb8cf726ca7e4ea211412d66ab5ecefb",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "house",
+      "source": "генерация OpenAI по изображению исходного репозитория",
+      "original": "/workspace/ELENIUM-originals/nord-house/house.png",
+      "native_size": [
+        1763,
+        892
+      ],
+      "web_path": "assets/images/nord-house/house.webp",
+      "web_size": [
+        1763,
+        892
+      ],
+      "bytes": 428620,
+      "sha256": "5ab6497dd7418a5d5fa3608308e39e266fdc6a6f22b0abc0cdc8e6a03248b161",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
+    },
+    {
+      "project": "nord-house",
+      "entity": "pent",
+      "source": "генерация OpenAI по изображению исходного репозитория",
+      "original": "/workspace/ELENIUM-originals/nord-house/pent.png",
+      "native_size": [
+        1796,
+        876
+      ],
+      "web_path": "assets/images/nord-house/pent.webp",
+      "web_size": [
+        1796,
+        876
+      ],
+      "bytes": 270012,
+      "sha256": "60314f6ec0f43918748e66a9bceb783d3c3c911adbdf2f3f03c7d935f70e08ea",
+      "review": "Предварительный просмотр контактного листа; проверка при 100% и полная приёмка не завершены"
     }
   ]
 }
