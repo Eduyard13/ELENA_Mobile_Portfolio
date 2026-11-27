@@ -1178,6 +1178,25 @@
       "bytes": 110748,
       "sha256": "90b912fc10d59c2c9efa35fdbe695edd328e83248406e8644e8c3260bd039a0f",
       "review": "Предварительный просмотр контактного листа; полная приёмка не завершена"
+    },
+    {
+      "project": "white-smile",
+      "entity": "esthetic",
+      "role": "условная иллюстрация консультации",
+      "source": "генерация OpenAI в этой задаче",
+      "original": "/workspace/ELENIUM-originals/white-smile/esthetic.png",
+      "native_size": [
+        1536,
+        1024
+      ],
+      "web_path": "assets/images/white-smile/esthetic.webp",
+      "web_size": [
+        1536,
+        1024
+      ],
+      "bytes": 136974,
+      "sha256": "681de798532ad15f2d27aa9d2b5c4e67ee07303447b211bd87d80a4171ff6a63",
+      "review": "Предварительный визуальный просмотр; полная приёмка не завершена"
     }
   ]
 }
